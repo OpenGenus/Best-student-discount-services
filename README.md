@@ -78,6 +78,8 @@ A student ID :credit_card:  is a key :key: that unlocks :closed_lock_with_key: s
 
 * [Ulysses](https://ulysses.app/students/): Almost 50% on a subscription
 
+* [Taskade](https://www.taskade.com/pricing): Taskade Genesis turns one prompt into a hosted app; tasks, notes, and Taskade EVE automations stay in one workspace for group projects. Code CYBER takes 30% off the first year of a yearly plan for new subscribers (yearly Starter, Pro, Business, or Max; Max monthly qualifies; monthly Starter, Pro, and Business do not; not Enterprise or one-time license; ends Dec 31, 2026) — type CYBER on the payment page at checkout.
+
 # Software
 
 ### Version control
